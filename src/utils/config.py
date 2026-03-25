@@ -1,0 +1,3 @@
+NB_LIGNES = 5000
+VILLE = "Fianarantsoa"
+ANNEE = 2026
